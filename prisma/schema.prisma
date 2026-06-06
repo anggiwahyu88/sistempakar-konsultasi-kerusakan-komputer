@@ -1,0 +1,41 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Get a free hosted Postgres database in seconds: `npx create-db`
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "mysql"
+}
+
+model Gejala {
+  kdgejala        String @id @db.VarChar(10)
+  gejalakerusakan String
+  kategori        String
+}
+
+model Kerusakan {
+  kdkerusakan String @id @db.VarChar(10)
+  kerusakan   String
+  solusi      String @db.Text
+
+  rules Rule[]
+}
+
+model Rule {
+  kdrule       String    @id @db.VarChar(10)
+  kdkerusakan  String    @db.VarChar(10)
+  kdgejala     Json      // ⬅️ simpan array string, contoh: ["G001","G003"]
+
+  kerusakan    Kerusakan @relation(fields: [kdkerusakan], references: [kdkerusakan])
+}
+
+model User {
+  id        String   @id @default(cuid())
+  username  String   @unique
+  password  String   // hash bcrypt
+}

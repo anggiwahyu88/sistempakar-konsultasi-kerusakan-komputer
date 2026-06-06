@@ -1,0 +1,214 @@
+.page {
+  flex: 1;
+  margin-left: 260px;
+  padding: 30px;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 25px;
+}
+
+.page-header h1 {
+  font-size: 32px;
+  margin-bottom: 5px;
+}
+
+.page-header p {
+  color: #6b7280;
+}
+
+.page-header button {
+  padding: 12px 20px;
+
+  border: none;
+
+  background: #0866ff;
+
+  color: white;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+}
+
+/* TABLE */
+
+.table-box {
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 15px;
+
+  margin-bottom: 30px;
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, .08);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th,
+table td {
+  padding: 15px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+table th {
+  background: #f9fafb;
+}
+
+/* BUTTON */
+
+.edit {
+  padding: 8px 14px;
+
+  border: none;
+
+  background: #f59e0b;
+
+  color: white;
+
+  border-radius: 6px;
+
+  margin-right: 8px;
+
+  cursor: pointer;
+}
+
+.delete {
+  padding: 8px 14px;
+
+  border: none;
+
+  background: #dc2626;
+
+  color: white;
+
+  border-radius: 6px;
+
+  cursor: pointer;
+}
+
+/* FORM */
+
+.form-box {
+  background: white;
+
+  padding: 30px;
+
+  border-radius: 15px;
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, .08);
+}
+
+.form-box h2 {
+  margin-bottom: 25px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+
+  padding: 14px;
+
+  border: 1px solid #d1d5db;
+
+  border-radius: 10px;
+
+  outline: none;
+}
+
+.form-group textarea {
+  min-height: 120px;
+  resize: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #0866ff;
+}
+
+.save {
+  width: 100%;
+
+  padding: 14px;
+
+  border: none;
+
+  background: #0866ff;
+
+  color: white;
+
+  border-radius: 10px;
+
+  font-size: 16px;
+
+  cursor: pointer;
+}
+
+.form-group select {
+  width: 100%;
+
+  padding: 14px;
+
+  border: 1px solid #d1d5db;
+
+  border-radius: 10px;
+
+  outline: none;
+
+  background: white;
+}
+
+.form-group select:focus {
+  border-color: #0866ff;
+}
+
+.checkbox-group {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 10px;
+}
+
+.checkbox-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-items: center;
+  font-size: 15px;
+  color: #111827;
+
+  cursor: pointer;
+}
+
+.checkbox-item input {
+  width: 18px;
+  height: 18px;
+
+  cursor: pointer;
+
+  accent-color: #0866ff;
+}
+
+.checkbox-item span {
+  font-weight: 500;
+  margin-left: 5px;
+}

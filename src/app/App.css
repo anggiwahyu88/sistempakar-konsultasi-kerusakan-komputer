@@ -1,0 +1,175 @@
+
+
+
+.diagnosa-page{
+  min-height:100vh;
+
+  padding:40px 20px;
+}
+
+/* HERO */
+
+.hero{
+  text-align:center;
+
+  margin-bottom:40px;
+}
+
+.hero h1{
+  font-size:42px;
+
+  color:#111827;
+
+  margin-bottom:15px;
+}
+
+.hero p{
+  color:#6b7280;
+
+  max-width:700px;
+
+  margin:auto;
+
+  line-height:1.7;
+}
+
+/* CONTENT */
+
+.diagnosa-container{
+  max-width:1200px;
+
+  margin:auto;
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(350px,1fr));
+
+  gap:30px;
+}
+
+/* CARD */
+
+.card{
+  background:white;
+
+  padding:30px;
+
+  border-radius:20px;
+
+  box-shadow:
+  0 5px 15px rgba(0,0,0,.08);
+}
+
+.card h2{
+  font-size:28px;
+
+  margin-bottom:10px;
+}
+
+.subtitle{
+  color:#6b7280;
+
+  margin-bottom:25px;
+}
+
+/* CHECKBOX */
+
+.checkbox-group{
+  display:flex;
+
+  flex-direction:column;
+
+  gap:16px;
+
+  margin-bottom:30px;
+}
+
+.checkbox-item{
+  display:flex;
+
+  align-items:center;
+
+  gap:12px;
+
+  font-size:16px;
+
+  cursor:pointer;
+
+  color:#111827;
+}
+
+.checkbox-item input{
+  width:18px;
+  height:18px;
+
+  accent-color:#0866ff;
+
+  cursor:pointer;
+}
+
+/* BUTTON */
+
+.diagnosa-btn{
+  width:100%;
+
+  padding:15px;
+
+  border:none;
+
+  border-radius:12px;
+
+  background:#0866ff;
+
+  color:white;
+
+  font-size:16px;
+
+  font-weight:bold;
+
+  cursor:pointer;
+
+  transition:.3s;
+}
+
+.diagnosa-btn:hover{
+  opacity:.9;
+}
+
+/* HASIL */
+
+.hasil-card{
+  display:flex;
+
+  flex-direction:column;
+
+  gap:20px;
+}
+
+.hasil-box{
+  background:#f9fafb;
+
+  padding:20px;
+
+  border-radius:15px;
+
+  border:
+  1px solid #e5e7eb;
+}
+
+.hasil-box h3{
+  margin-bottom:12px;
+
+  color:#111827;
+}
+
+.hasil-box p,
+.hasil-box li{
+  color:#374151;
+
+  line-height:1.7;
+}
+
+.hasil-box ul{
+  padding-left:20px;
+}

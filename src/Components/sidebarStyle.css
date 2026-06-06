@@ -1,0 +1,53 @@
+.sidebar {
+    position: fixed;
+    width: 260px;
+    height: 100%;
+    background: #111827;
+
+    color: white;
+
+    padding: 25px;
+}
+
+.logo {
+    margin-bottom: 40px;
+}
+
+.menu {
+
+    display: flex;
+    flex-direction: column;
+}
+
+.menu a {
+    padding: 14px;
+
+    margin-bottom: 12px;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+.menu a:hover {
+    background: #1f2937;
+}
+
+.active {
+    background: #0866ff;
+}
+
+.logout {
+    margin-top: 40px;
+
+    background: #dc2626;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    width: 100%;
+    height: 100%;
+}
